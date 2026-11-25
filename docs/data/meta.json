@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-11-20",
- "this_week": "2026-W47",
- "product_count": 2787,
- "review_count": 59,
+ "updated_at": "2026-11-25",
+ "this_week": "2026-W48",
+ "product_count": 3193,
+ "review_count": 442,
  "errors": [
-  "ministop_jp 抓到 0 筆，可能網站改版",
-  "翻譯額度：本次上限 0 支（本月已用 2000/2000），57 支留待下次"
+  "本次未開啟翻譯，440 支商品待翻譯（手動執行時勾選翻譯即可補上）",
+  "官方新聞稿有 5 篇待分析（需開啟翻譯）"
  ],
  "sources": {
   "seven_jp": 1,
