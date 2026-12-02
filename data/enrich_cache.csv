@@ -773,12 +773,18 @@ familymart_jp:4790679,,,NON_FOOD,,1.00,rule,2026-11-03,,,,d0172a54,
 familymart_jp:4790693,,,NON_FOOD,,1.00,rule,2026-11-03,,,,d0172a54,
 familymart_jp:4790808,,,NON_FOOD,,1.00,rule,2026-11-11,,,,d0172a54,
 familymart_jp:4790938,,,NON_FOOD,,1.00,rule,2026-11-25,,,,d0172a54,
+familymart_jp:4791300,,,NON_FOOD,,1.00,rule,2026-12-03,,,,d0172a54,
 familymart_jp:4792338,,,NON_FOOD,,1.00,rule,2026-11-25,,,,d0172a54,
 familymart_jp:4792598,,,NON_FOOD,,1.00,rule,2026-11-11,,,,d0172a54,
 familymart_jp:4793366,,,NON_FOOD,,1.00,rule,2026-10-28,,,,d0172a54,
 familymart_jp:4793755,,,NON_FOOD,,1.00,rule,2026-11-25,,,,d0172a54,
+familymart_jp:4793786,,,NON_FOOD,,1.00,rule,2026-12-03,,,,d0172a54,
 familymart_jp:4793885,,,NON_FOOD,,1.00,rule,2026-11-11,,,,d0172a54,
 familymart_jp:4793915,,,NON_FOOD,,1.00,rule,2026-11-11,,,,d0172a54,
+familymart_jp:4794004,,,NON_FOOD,,1.00,rule,2026-12-03,,,,d0172a54,
+familymart_jp:4794288,,,NON_FOOD,,1.00,rule,2026-12-03,,,,d0172a54,
+familymart_jp:4794554,,,NON_FOOD,,1.00,rule,2026-12-03,,,,d0172a54,
+familymart_jp:4794820,,,NON_FOOD,,1.00,rule,2026-12-03,,,,d0172a54,
 familymart_jp:4795131,史努比 吊飾＆巧克力蛋酥,食玩,SNACK_SWEET,巧克力|蛋|聯名・IP,0.6,sample-manual,,d86b856c,3de9c58e,e6746ca2,d0172a54,
 familymart_jp:4795322,Fate/Grand Order 威化餅15（附卡）,食玩,SNACK_SWEET,聯名・IP,0.6,sample-manual,,d86b856c,3de9c58e,e6746ca2,d0172a54,
 familymart_jp:4795391,,,NON_FOOD,,1.00,rule,2026-11-06,,,,d0172a54,
@@ -830,6 +836,7 @@ familymart_jp:6391508,,,NON_FOOD,,1.00,rule,2026-11-13,,,,d0172a54,
 familymart_jp:6391515,,,NON_FOOD,,1.00,rule,2026-11-13,,,,d0172a54,
 familymart_jp:6391522,,,NON_FOOD,,1.00,rule,2026-11-20,,,,d0172a54,
 familymart_jp:6391539,,,NON_FOOD,,1.00,rule,2026-11-20,,,,d0172a54,
+familymart_jp:6391546,,,NON_FOOD,,1.00,rule,2026-12-03,,,,d0172a54,
 familymart_jp:6391553,,,NON_FOOD,,1.00,rule,2026-11-18,,,,d0172a54,
 familymart_jp:6391560,,,NON_FOOD,,1.00,rule,2026-11-18,,,,d0172a54,
 familymart_jp:6391577,,,NON_FOOD,,1.00,rule,2026-11-18,,,,d0172a54,
@@ -841,6 +848,7 @@ familymart_jp:7443879,,,NON_FOOD,,1.00,rule,2026-11-06,,,,d0172a54,
 familymart_jp:7831843,,,NON_FOOD,,1.00,rule,2026-11-11,,,,d0172a54,
 familymart_jp:7831850,,,NON_FOOD,,1.00,rule,2026-11-11,,,,d0172a54,
 familymart_jp:7912801,,,NON_FOOD,,1.00,rule,2026-11-18,,,,d0172a54,
+familymart_jp:7913983,,,NON_FOOD,,1.00,rule,2026-12-03,,,,d0172a54,
 familymart_jp:7915130,,,NON_FOOD,,1.00,rule,2026-10-28,,,,d0172a54,
 familymart_jp:7916007,,,NON_FOOD,,1.00,rule,2026-11-02,,,,d0172a54,
 familymart_jp:7916090,一番賞 角落小夥伴,,NON_FOOD,,0.99,sample-manual,,,3de9c58e,,d0172a54,
@@ -1161,6 +1169,7 @@ lawson_jp:1534539,Uchi Café×八天堂 蓬鬆軟綿卡士達戚風蛋糕,奶油
 lawson_jp:1534540,巧克力千層蛋糕,,DESSERT,巧克力,0.95,gemini-3.8-flash,2026-11-20,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 lawson_jp:1534541,加量登場 融雪巧克力可麗餅,Lawson爆量增量企劃限定商品。,DESSERT,巧克力|捲・可麗餅|大份量・增量,0.95,gemini-3.8-flash,2026-11-20,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 lawson_jp:1534542,爆量！巴斯克乳酪蛋糕,熱門巴斯克起司蛋糕增量版本,DESSERT,起司|大份量・增量|濃厚,0.95,gemini-3.8-flash,2026-11-20,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
+lawson_jp:1534948,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 ministop_jp:halohalo:b1d747a3,果實冰煉乳草莓Halo-halo刨冰,刨片冷凍草莓淋上甜美煉乳，頂端覆上招牌香草霜淇淋。,ICE_SOFT,草莓|水果|杯裝・甜點杯,0.95,gemini-3.8-flash,2026-11-06,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 ministop_jp:halohalo:f33231ac,跳跳糖彈珠汽水Halo-halo刨冰,清爽彈珠汽水刨冰撒上跳跳糖顆粒，再疊上招牌霜淇淋。,ICE_SOFT,杯裝・甜點杯,0.95,gemini-3.8-flash,2026-11-06,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 ministop_jp:parfait:144e0be4,香氣西洋梨聖代,鋪滿芳醇多汁的西洋梨果肉與果醬的清爽風味聖代。,ICE_SOFT,水果|杯裝・甜點杯,0.95,gemini-3.8-flash,2026-11-06,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
@@ -1181,6 +1190,8 @@ seven_jp:010131,,,ALCOHOL,,1.00,rule,2026-11-25,,,,d0172a54,
 seven_jp:010146,,,ALCOHOL,,1.00,rule,2026-10-28,,,,d0172a54,
 seven_jp:010389,,,ALCOHOL,,1.00,rule,2026-11-03,,,,d0172a54,
 seven_jp:010486,,,ALCOHOL,,1.00,rule,2026-10-28,,,,d0172a54,
+seven_jp:010628,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
+seven_jp:010631,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 seven_jp:010768,,,ALCOHOL,,1.00,rule,2026-11-03,,,,d0172a54,
 seven_jp:010925,,,ALCOHOL,,1.00,rule,2026-10-28,,,,d0172a54,
 seven_jp:010993,SAPPORO 冬物語 350ml,日本冬季限定發售的經典啤酒,ALCOHOL,冬季限定|季節限定,0.95,gemini-3.8-flash,2026-11-03,d86b856c,aae788f0,aae788f0,d0172a54,
@@ -1210,14 +1221,18 @@ seven_jp:011693,KIRIN Good Ale 愛爾啤酒 350ml,,ALCOHOL,,0.95,gemini-3.8-flas
 seven_jp:011694,KIRIN Good Ale 愛爾啤酒 500ml,,ALCOHOL,大份量・增量,0.95,gemini-3.8-flash,2026-11-13,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 seven_jp:011697,,,ALCOHOL,,1.00,rule,2026-11-11,,,,d0172a54,
 seven_jp:011699,越後啤酒 水果啤酒研究所 雙重莓果 350ml,越後啤酒水果啤酒系列。,ALCOHOL,莓果|水果,0.95,gemini-3.8-flash,2026-11-20,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
+seven_jp:011726,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 seven_jp:020356,,,ALCOHOL,,1.00,rule,2026-11-18,,,,d0172a54,
+seven_jp:020365,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 seven_jp:020454,,,ALCOHOL,,1.00,rule,2026-11-25,,,,d0172a54,
 seven_jp:020455,善光寺秘藏酒 高精白辛口清酒 300ml,,ALCOHOL,,0.95,gemini-3.8-flash,2026-11-20,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 seven_jp:020460,雲海木挽 BLUE 25度 燒酎 900ml,宮崎縣本格芋燒酎,ALCOHOL,,0.95,gemini-3.8-flash,2026-11-13,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 seven_jp:020469,雲海蕎麥燒酎 25度盒裝 900ml,經典蕎麥蒸餾燒酎大容量紙包裝,ALCOHOL,,0.95,gemini-3.8-flash,2026-10-28,d86b856c,3de9c58e,e6746ca2,d0172a54,
 seven_jp:020474,,,ALCOHOL,,1.00,rule,2026-11-25,,,,d0172a54,
 seven_jp:020549,菊水 五郎八濁酒 180ml,新潟菊水酒造秋冬限定的濃郁甘甜濁酒。,ALCOHOL,濃厚|冬季限定|季節限定,0.95,gemini-3.8-flash,2026-10-29,d86b856c,3de9c58e,e6746ca2,d0172a54,
+seven_jp:020565,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 seven_jp:020766,,,ALCOHOL,,1.00,rule,2026-10-28,,,,d0172a54,
+seven_jp:020770,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 seven_jp:020793,克 新 無手勝流 25度番薯燒酎 900ml,鹿兒島本格芋燒酎,ALCOHOL,地瓜|在地食材・產地,0.95,gemini-3.8-flash,2026-11-02,d86b856c,3de9c58e,e6746ca2,d0172a54,
 seven_jp:020883,,,ALCOHOL,,1.00,rule,2026-11-11,,,,d0172a54,
 seven_jp:020942,SAGA HI 調酒 350ml,,ALCOHOL,,0.80,gemini-3.8-flash,2026-11-13,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
@@ -1247,12 +1262,15 @@ seven_jp:030464,,,ALCOHOL,,1.00,rule,2026-11-18,,,,d0172a54,
 seven_jp:030492,,,ALCOHOL,,1.00,rule,2026-11-18,,,,d0172a54,
 seven_jp:030540,月桂冠 微醺微泡清酒 水蜜桃 200ml,以日本清酒為基底調和水蜜桃果汁的低酒精氣泡酒,ALCOHOL,桃子|水果,0.95,gemini-3.8-flash,2026-11-13,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 seven_jp:030543,,,ALCOHOL,,1.00,rule,2026-11-25,,,,d0172a54,
+seven_jp:030552,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 seven_jp:030618,,,ALCOHOL,,1.00,rule,2026-11-03,,,,d0172a54,
+seven_jp:030652,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 seven_jp:030697,,,ALCOHOL,,1.00,rule,2026-10-28,,,,d0172a54,
 seven_jp:030704,,,ALCOHOL,,1.00,rule,2026-11-03,,,,d0172a54,
 seven_jp:030808,-196無糖 柚子＆蜜柑＆葡萄柚沙瓦 350ml,,ALCOHOL,柑橘|水果,0.95,gemini-3.8-flash,2026-11-13,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 seven_jp:030828,,,ALCOHOL,,1.00,rule,2026-10-28,,,,d0172a54,
 seven_jp:030888,余市 單一麥芽威士忌 700ml,Nikka威士忌旗下重泥煤與石炭直火蒸餾代表作,ALCOHOL,高級・頂級,0.95,gemini-3.8-flash,2026-11-03,d86b856c,aae788f0,aae788f0,d0172a54,
+seven_jp:030934,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 seven_jp:030977,,,ALCOHOL,,1.00,rule,2026-11-25,,,,d0172a54,
 seven_jp:030988,,,ALCOHOL,,1.00,rule,2026-10-28,,,,d0172a54,
 seven_jp:030999,,,ALCOHOL,,1.00,rule,2026-10-28,,,,d0172a54,
@@ -1512,6 +1530,7 @@ seven_jp:045077,手卷飯糰 辣味高菜,經典手卷海苔飯糰包入微辣�
 seven_jp:045078,味付海苔飯糰 明太子美乃滋,使用調味海苔包裹微辣明太子與美乃滋餡料。,FRESH_RICE,明太子・鱈魚子|海鮮,0.95,gemini-3.8-flash,2026-11-13,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 seven_jp:045079,沖繩炊飯,沖繩鄉土豬肉蔬菜高湯什錦炊飯,FRESH_BENTO,在地食材・產地,0.95,gemini-3.8-flash,2026-11-13,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
 seven_jp:045080,沖繩炊飯飯糰,沖繩傳統風味什錦炊飯（じゅーしー）,FRESH_RICE,在地食材・產地,0.95,gemini-3.8-flash,2026-11-13,d86b856c,aae788f0,aae788f0,d0172a54,aae788f0
+seven_jp:051565,,,ALCOHOL,,1.00,rule,2026-12-03,,,,d0172a54,
 seven_jp:053765,墨西哥捲餅 雙熱狗BBQ醬,,FRESH_SANDWICH,捲・可麗餅|東南亞・異國,0.85,sample-manual,,d86b856c,3de9c58e,e6746ca2,d0172a54,
 seven_jp:053766,墨西哥塔可肉醬莎莎起司捲餅,包入塔可風味碎肉、莎莎醬與融化起司,FRESH_SANDWICH,起司|捲・可麗餅|東南亞・異國,0.95,gemini-3.8-flash,2026-10-29,d86b856c,3de9c58e,e6746ca2,d0172a54,
 seven_jp:053834,墨西哥捲餅 雙熱狗濃厚肉醬,,FRESH_SANDWICH,濃厚|捲・可麗餅|東南亞・異國,0.85,sample-manual,,d86b856c,3de9c58e,e6746ca2,d0172a54,
