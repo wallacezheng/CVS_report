@@ -1,12 +1,9 @@
 {
  "updated_at": "2026-12-03",
  "this_week": "2026-W49",
- "product_count": 3626,
- "review_count": 856,
- "errors": [
-  "本次未開啟翻譯，854 支商品待翻譯（手動執行時勾選翻譯即可補上）",
-  "官方新聞稿有 15 篇待分析（需開啟翻譯）"
- ],
+ "product_count": 3627,
+ "review_count": 3,
+ "errors": [],
  "sources": {
   "seven_jp": 1,
   "familymart_jp": 1,
