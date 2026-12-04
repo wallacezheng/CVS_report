@@ -7,11 +7,22 @@
       "name": "每週三 14:00",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
-      "position": [0, 0],
+      "position": [
+        0,
+        0
+      ],
       "parameters": {
         "rule": {
           "interval": [
-            { "field": "weeks", "weeksInterval": 1, "triggerAtDay": [3], "triggerAtHour": 14, "triggerAtMinute": 0 }
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                3
+              ],
+              "triggerAtHour": 14,
+              "triggerAtMinute": 0
+            }
           ]
         }
       }
@@ -21,15 +32,26 @@
       "name": "取得爬取紀錄",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [240, 0],
+      "position": [
+        240,
+        0
+      ],
       "parameters": {
         "method": "GET",
         "url": "https://api.github.com/repos/wallacezheng/CVS_report/actions/workflows/crawl.yml/runs?per_page=10",
         "sendHeaders": true,
-        "headerParameters": { "parameters": [
-          { "name": "Accept", "value": "application/vnd.github+json" },
-          { "name": "User-Agent", "value": "CVS-report-health-check" }
-        ] },
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "User-Agent",
+              "value": "CVS-report-health-check"
+            }
+          ]
+        },
         "options": {}
       }
     },
@@ -38,11 +60,21 @@
       "name": "讀取商品資料",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [480, 0],
+      "position": [
+        480,
+        0
+      ],
       "parameters": {
         "method": "GET",
         "url": "https://raw.githubusercontent.com/wallacezheng/CVS_report/main/data/products.csv",
-        "options": { "response": { "response": { "responseFormat": "text", "outputPropertyName": "data" } } }
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "data"
+            }
+          }
+        }
       }
     },
     {
@@ -50,11 +82,49 @@
       "name": "讀取 Gemini 用量",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [720, 0],
+      "position": [
+        720,
+        0
+      ],
       "parameters": {
         "method": "GET",
         "url": "https://raw.githubusercontent.com/wallacezheng/CVS_report/main/data/gemini_usage.csv",
-        "options": { "response": { "response": { "responseFormat": "text", "outputPropertyName": "data" } } }
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "data"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "b1a7c2d0-0007-4c00-8000-000000000007",
+      "name": "取得もぐナビ紀錄",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        840,
+        160
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "https://api.github.com/repos/wallacezheng/CVS_report/actions/workflows/mognavi.yml/runs?per_page=30",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "User-Agent",
+              "value": "CVS-report-health-check"
+            }
+          ]
+        },
+        "options": {}
       }
     },
     {
@@ -62,32 +132,111 @@
       "name": "健檢計算",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [960, 0],
-      "parameters": { "mode": "runOnceForAllItems", "jsCode": "@file:weekly-health.code.js" }
+      "position": [
+        960,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "@file:weekly-health.code.js"
+      }
     },
     {
       "id": "b1a7c2d0-0006-4c00-8000-000000000006",
       "name": "寄出健檢信",
       "type": "n8n-nodes-base.emailSend",
       "typeVersion": 2.1,
-      "position": [1200, 0],
+      "position": [
+        1200,
+        0
+      ],
       "parameters": {
         "fromEmail": "__ALERT_FROM__",
         "toEmail": "__ALERT_TO__",
         "subject": "={{ $json.subject }}",
         "emailFormat": "html",
         "html": "={{ $json.html }}",
-        "options": { "appendAttribution": false }
+        "options": {
+          "appendAttribution": false
+        }
       },
-      "credentials": { "smtp": { "name": "CVS Gmail" } }
+      "credentials": {
+        "smtp": {
+          "name": "CVS Gmail"
+        }
+      }
     }
   ],
   "connections": {
-    "每週三 14:00": { "main": [[{ "node": "取得爬取紀錄", "type": "main", "index": 0 }]] },
-    "取得爬取紀錄": { "main": [[{ "node": "讀取商品資料", "type": "main", "index": 0 }]] },
-    "讀取商品資料": { "main": [[{ "node": "讀取 Gemini 用量", "type": "main", "index": 0 }]] },
-    "讀取 Gemini 用量": { "main": [[{ "node": "健檢計算", "type": "main", "index": 0 }]] },
-    "健檢計算": { "main": [[{ "node": "寄出健檢信", "type": "main", "index": 0 }]] }
+    "每週三 14:00": {
+      "main": [
+        [
+          {
+            "node": "取得爬取紀錄",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "取得爬取紀錄": {
+      "main": [
+        [
+          {
+            "node": "讀取商品資料",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "讀取商品資料": {
+      "main": [
+        [
+          {
+            "node": "讀取 Gemini 用量",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "讀取 Gemini 用量": {
+      "main": [
+        [
+          {
+            "node": "取得もぐナビ紀錄",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "健檢計算": {
+      "main": [
+        [
+          {
+            "node": "寄出健檢信",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "取得もぐナビ紀錄": {
+      "main": [
+        [
+          {
+            "node": "健檢計算",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
   },
-  "settings": { "timezone": "Asia/Taipei", "executionOrder": "v1" }
+  "settings": {
+    "timezone": "Asia/Taipei",
+    "executionOrder": "v1"
+  }
 }

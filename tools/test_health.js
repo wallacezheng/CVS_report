@@ -3,6 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const { healthCheck, isoWeek } = require('../n8n/weekly-health.code.js');
+const assert = require('assert');
 const root = path.join(__dirname, '..');
 const now = process.argv[3] ? new Date(process.argv[3] + 'T01:00:00Z') : new Date();
 const runs = process.argv[2] ? JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))
@@ -12,8 +13,9 @@ const r = healthCheck({
   productsCsv: fs.readFileSync(path.join(root, 'data/products.csv'), 'utf8'),
   usageCsv: fs.readFileSync(path.join(root, 'data/gemini_usage.csv'), 'utf8'),
   now, maxUsd: 10,
+  mognaviRuns: { workflow_runs: [{ status: 'completed', conclusion: 'success', display_title: 'mognavi update', created_at: '2026-11-02T04:38:42Z' }] },
 });
-const assert = require('assert');
+assert.ok(r.warns.some(w => w.includes('もぐナビ')) === ((now - new Date('2026-11-02')) / 86400e3 > 8), 'もぐナビ 提醒判斷');
 assert.strictEqual(isoWeek('2026-11-04'), '2026-W45');
 assert.strictEqual(isoWeek('2027-01-01'), '2026-W53');
 assert.strictEqual(isoWeek('2026-01-01'), '2026-W01');

@@ -48,7 +48,7 @@ function expectedCrawl(now) {
 const median = a => { const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-function healthCheck({ runs, productsCsv, usageCsv, now = new Date(), maxUsd = 10, dashboardUrl = '' }) {
+function healthCheck({ runs, productsCsv, usageCsv, mognaviRuns = null, now = new Date(), maxUsd = 10, dashboardUrl = '' }) {
   const today = ymd(now);
   const week = isoWeek(today);
   const issues = [];   // 異常（需要處理）
@@ -127,6 +127,23 @@ function healthCheck({ runs, productsCsv, usageCsv, now = new Date(), maxUsd = 1
   else if (pct >= 0.8) { warns.push(`本月 Gemini 花費 US$${usd.toFixed(2)}，已達上限的 ${Math.round(pct * 100)}%`); lines.push(['Gemini 本月花費', `US$${usd.toFixed(2)}／上限 ${maxUsd}`, 'warn']); }
   else lines.push(['Gemini 本月花費', `US$${usd.toFixed(2)}／上限 ${maxUsd}`, 'ok']);
 
+  // 3b. もぐナビ：只能手動、每週最多一次 update；這裡只提醒距上次 update 幾天，不會自動去抓
+  if (mognaviRuns) {
+    const mr = (mognaviRuns.workflow_runs || []).filter(r => r.status === 'completed' && r.conclusion === 'success');
+    const up = mr.find(r => /update/.test(r.display_title || '')) || mr.find(r => (r.display_title || '') === 'mognavi');
+    if (!up) {
+      warns.push('找不到もぐナビ的更新紀錄（GitHub Actions → mognavi → mode 選 update 手動執行）');
+      lines.push(['もぐナビ口碑', '找不到更新紀錄', 'warn']);
+    } else {
+      const d = ymd(new Date(up.created_at));
+      const days = Math.floor((new Date(today) - new Date(d)) / DAY);
+      if (days > 7) {
+        warns.push(`もぐナビ已 ${days} 天沒更新（上次 ${d}）。GitHub Actions → mognavi → mode 選 update 手動執行`);
+        lines.push(['もぐナビ口碑', `上次更新 ${d}（${days} 天前）`, 'warn']);
+      } else lines.push(['もぐナビ口碑', `上次更新 ${d}`, 'ok']);
+    }
+  }
+
   // 4. 待翻譯
   // 非食品與酒類依規則不翻譯（不花 Gemini 費用），不算待翻譯
   const untranslated = products.filter(p => !p.name_zh && !['NON_FOOD', 'ALCOHOL'].includes(p.category_code)).length;
@@ -166,6 +183,7 @@ if (typeof $ === 'function') {
     runs: $('取得爬取紀錄').first().json,
     productsCsv: $('讀取商品資料').first().json.data,
     usageCsv: $('讀取 Gemini 用量').first().json.data,
+    mognaviRuns: $('取得もぐナビ紀錄').first().json,
     now: new Date(),
     maxUsd: Number('__MAX_USD__') || 10,
     dashboardUrl: '__DASHBOARD_URL__',

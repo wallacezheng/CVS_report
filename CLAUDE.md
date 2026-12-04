@@ -83,5 +83,6 @@ Variables（可選）：MAX_ENRICH_PER_RUN、MAX_ENRICH_PER_MONTH、MAX_GEMINI_U
 - 2026-11-06 分類新增「吐司」BAKERY_TOAST（split_from BAKERY）、「霜淇淋」ICE_SOFT（split_from ICE|DESSERT）。機制：`enrich.reclassify` 依 `category_version`（分類代碼＋說明的指紋）判斷，只把 split_from 原分類的商品送 Gemini、在「原分類／新分類」間擇一，其餘只蓋版本；異動記 `data/category_history.csv`。首跑 377 支送判、6 支改為吐司、霜淇淋 0 支（日本三家與韓國兩家新品頁沒有店內霜淇淋），US$0.32。快照定義升 insights-v2（歷週洞察頁比較不同定義版本會提示）。`tools/init_sheet.py` 覆蓋設定分頁前會備份到「備份_分頁名」並在 log 列出被覆蓋的差異列。導覽、手冊已更新。
 - 2026-11-06 Ministop（Wallace 決定只收冷甜點頁）：`ministop_jp.py` 抓 /syohin/sweets/softcream/、parfait/（div.syohinColumnBox02 .column；同卡多口味各算一支、「得盛」大份量不另算、無價格的宣傳卡不收）、halohalo/（圖片 alt 取品名價格，SOLD OUT 不收）。robots.txt 只擋營養成分 PDF；利用規約禁止營利目的（同 7-Eleven）。首跑 14 支全部判為霜淇淋（US$0.03）；「発売中」的常態品（北海道ミルクソフト）與哈囉哈囉沒有發售日，以首次抓到日（W45）為上架週。
 - 2026-11-13 儀表板：新品總覽的分類長條圖、口味熱度、價格帶的週次軸改用 `axisWeeks()`（新品數 ≥20 支的週、最近 8 週），避免 Ministop 等只列在售品項的舊發售週（W09、W31…）拉出稀疏欄位；寬表格加 `table.sticky1` 讓第一欄捲動時固定（口味熱度、價格帶、品類×口味）。
+- 2026-12-04 もぐナビ自 11-02 後無人手動更新，資料停在 11 月（12-03 crawl 只是重新產生加密檔）。已手動 update 一次；mognavi.yml 加 `run-name: mognavi ${{ inputs.mode }}`，每週健檢新增節點「取得もぐナビ紀錄」，距上次成功 update 超過 7 天列為提醒（只提醒，不自動抓）。
 - 下一步：韓國熱賣訊號（評估見 Project 文件「來源評估與決策紀錄」：emart24 可直接做；CU／GS25 需 probe；Naver 新聞 API 需 Wallace 申請金鑰）。
 - 待 Wallace：GCP 預算快訊與 Vertex AI 配額；もぐナビbiz 授權洽詢。
