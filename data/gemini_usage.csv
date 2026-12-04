@@ -26,3 +26,4 @@ date,source,calls,items,prompt_tokens,output_tokens,thought_tokens,est_usd,model
 2026-11-20,translate,9,164,25042,17521,0,0.1690,gemini-3.8-flash,aae788f0
 2026-12-03,translate,43,855,124366,91095,15479,0.9859,gemini-3.8-flash,aae788f0
 2026-12-03,press,3,15,36977,2904,2264,0.0942,gemini-3.8-flash,b106d7bb
+2026-12-04,mognavi,5,47,29551,5368,0,0.0846,gemini-3.8-flash,20aaebfe
