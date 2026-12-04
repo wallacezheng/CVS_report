@@ -1,4 +1,5 @@
 name: mognavi
+run-name: mognavi ${{ inputs.mode }}
 
 # もぐナビ週排行與口碑（內部研究）。結果只寫入 Google Sheet，不寫入公開 repo、不寄信。
 # 2026-10-29 起もぐナビ對本程式回應 403（第一次執行後被封鎖），已停用自動排程；不做繞過。
