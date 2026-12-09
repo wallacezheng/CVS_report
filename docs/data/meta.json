@@ -1,9 +1,13 @@
 {
- "updated_at": "2026-12-03",
- "this_week": "2026-W49",
- "product_count": 3627,
- "review_count": 3,
- "errors": [],
+ "updated_at": "2026-12-09",
+ "this_week": "2026-W50",
+ "product_count": 3952,
+ "review_count": 312,
+ "errors": [
+  "cu_kr 爬取失敗：HTTPSConnectionPool(host='cu.bgfretail.com', port=443): Max retries exceeded with url: /product/productAjax.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='cu.bgfretail.com', port=443) at 0x7bd67f999820>, 'Connection to cu.bgfretail.com timed out. (connect timeout=30)'))",
+  "本次未開啟翻譯，309 支商品待翻譯（手動執行時勾選翻譯即可補上）",
+  "官方新聞稿有 6 篇待分析（需開啟翻譯）"
+ ],
  "sources": {
   "seven_jp": 1,
   "familymart_jp": 1,
