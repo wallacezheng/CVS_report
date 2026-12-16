@@ -29,6 +29,9 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 排隊等前一次執行完才開始時，要拿到它剛寫回的資料，不能用觸發當下的版本
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
