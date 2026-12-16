@@ -1,0 +1,39 @@
+name: netdiag
+
+# 連線診斷（只檢查網路層，不抓資料）：DNS、TCP 連線、HTTP 回應碼、路由。用來判斷來源抓不到的原因。
+on:
+  workflow_dispatch:
+    inputs:
+      hosts:
+        description: "要診斷的主機（空白分隔）"
+        default: "cu.bgfretail.com www.bgfretail.com emart24.co.kr www.7-eleven.co.kr"
+
+permissions:
+  contents: read
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Runner 對外 IP 與所在地
+        run: |
+          curl -s --max-time 10 https://ipinfo.io/json | grep -E '"(ip|city|region|country|org)"' || true
+      - name: 診斷
+        env:
+          HOSTS: ${{ inputs.hosts }}
+        run: |
+          sudo apt-get install -y -qq dnsutils traceroute >/dev/null 2>&1 || true
+          for h in $HOSTS; do
+            echo "=================== $h"
+            echo "--- DNS (系統)"; dig +short "$h" || true
+            echo "--- DNS (8.8.8.8)"; dig +short "$h" @8.8.8.8 || true
+            for port in 443 80; do
+              echo "--- TCP $port"
+              timeout 12 bash -c "</dev/tcp/$h/$port" && echo "TCP $port 連得上" || echo "TCP $port 連不上（逾時或拒絕）"
+            done
+            echo "--- HTTPS 回應"
+            curl -s -o /dev/null -w "HTTP %{http_code}  連線 %{time_connect}s  總計 %{time_total}s  IP %{remote_ip}\n" --connect-timeout 15 --max-time 30 "https://$h/" || echo "curl 失敗（exit $?）"
+            echo "--- 路由（TCP 443，前 20 跳）"
+            sudo timeout 60 traceroute -T -p 443 -m 20 -w 2 -q 1 "$h" 2>&1 | tail -n 22 || true
+          done
