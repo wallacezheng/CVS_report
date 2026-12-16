@@ -84,5 +84,6 @@ Variables（可選）：MAX_ENRICH_PER_RUN、MAX_ENRICH_PER_MONTH、MAX_GEMINI_U
 - 2026-11-06 Ministop（Wallace 決定只收冷甜點頁）：`ministop_jp.py` 抓 /syohin/sweets/softcream/、parfait/（div.syohinColumnBox02 .column；同卡多口味各算一支、「得盛」大份量不另算、無價格的宣傳卡不收）、halohalo/（圖片 alt 取品名價格，SOLD OUT 不收）。robots.txt 只擋營養成分 PDF；利用規約禁止營利目的（同 7-Eleven）。首跑 14 支全部判為霜淇淋（US$0.03）；「発売中」的常態品（北海道ミルクソフト）與哈囉哈囉沒有發售日，以首次抓到日（W45）為上架週。
 - 2026-11-13 儀表板：新品總覽的分類長條圖、口味熱度、價格帶的週次軸改用 `axisWeeks()`（新品數 ≥20 支的週、最近 8 週），避免 Ministop 等只列在售品項的舊發售週（W09、W31…）拉出稀疏欄位；寬表格加 `table.sticky1` 讓第一欄捲動時固定（口味熱度、價格帶、品類×口味）。
 - 2026-12-04 もぐナビ自 11-02 後無人手動更新，資料停在 11 月（12-03 crawl 只是重新產生加密檔）。已手動 update 一次；mognavi.yml 加 `run-name: mognavi ${{ inputs.mode }}`，每週健檢新增節點「取得もぐナビ紀錄」，距上次成功 update 超過 7 天列為提醒（只提醒，不自動抓）。
+- 2026-12-16 CU（cu.bgfretail.com）自 12-09 起從 GitHub 主機連線逾時（12-09、12-16 皆然），比照 7-Eleven 韓國不繞過，先觀察；CU 既有商品保留。12-16 週三排程延遲到 18:13（台灣）才跑，和手動執行撞在一起，手動那次因 checkout 用觸發當下的版本而寫回衝突；crawl.yml、mognavi.yml 的 checkout 改為 `ref: ${{ github.ref_name }}`（排隊後拿最新 main）。もぐナビ 12-16 手動 update 成功（W51，133 商品）。
 - 下一步：韓國熱賣訊號（評估見 Project 文件「來源評估與決策紀錄」：emart24 可直接做；CU／GS25 需 probe；Naver 新聞 API 需 Wallace 申請金鑰）。
 - 待 Wallace：GCP 預算快訊與 Vertex AI 配額；もぐナビbiz 授權洽詢。
